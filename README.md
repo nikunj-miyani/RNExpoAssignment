@@ -48,3 +48,41 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+======================================================================================
+
+# Expo WebView + Notifications + Video Player App
+
+## Features
+
+- Embedded website using WebView
+- Two delayed local notifications
+- Notification on WebView load
+- HLS video playback using Expo AV
+- Smooth navigation between screens
+- Expo Go compatible
+
+## Tech Stack
+
+- Expo
+- React Native
+- React Navigation
+- Expo Notifications
+- Expo expo-video
+
+## Running the App
+
+```bash
+npm install
+npx expo start
+```
+
+=======================================================================================
+
+Notes:
+
+Notifications trigger after a 3-second delay
+
+Video supports HLS streaming
+
+Clean and reusable UI components
